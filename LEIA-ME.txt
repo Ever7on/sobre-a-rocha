@@ -1,0 +1,13 @@
+SOBRE A ROCHA — versão para instalar no Android
+
+1. Publique TODOS os arquivos desta pasta num site com https
+   (ex.: GitHub Pages: crie um repositório, envie os arquivos e ative
+   Settings > Pages > Branch main / root).
+2. No Android, abra o link no Google Chrome.
+3. Toque no menu ⋮ > "Instalar app" (ou "Adicionar à tela inicial").
+4. O ícone "Sobre a Rocha" aparece na tela inicial. O jogo abre em tela
+   cheia, na horizontal, e funciona sem internet depois da 1ª abertura.
+
+Para atualizar: envie o novo index.html no mesmo lugar. Com internet,
+o app baixa a versão nova sozinho (feche e abra o app duas vezes).
+Os jogos salvos ficam guardados no próprio celular.
