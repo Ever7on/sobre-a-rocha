@@ -1,6 +1,6 @@
 # Sobre a Rocha — Aventuras com os heróis da Bíblia
 
-Jogo de blocos para crianças, com 33 missões em 9 mundos, seguindo as histórias da Bíblia do Gênesis ao Apocalipse. Cada mundo é liberado quando as histórias do anterior terminam.
+Jogo de blocos para crianças, com 46 missões em 9 mundos, seguindo as histórias da Bíblia do Gênesis ao Apocalipse. Cada mundo é liberado quando as histórias do anterior terminam.
 Cada história concluída vira uma página do Diário Bíblico.
 
 **Jogar e instalar no celular:** https://ever7on.github.io/sobre-a-rocha/
